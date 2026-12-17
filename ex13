@@ -1,0 +1,18 @@
+def nth_index(a_list, target, occurrence_num):
+    found = 0
+    for index, value in enumerate(a_list):
+        if value == target:
+            found += 1
+            if found == occurrence_num:
+                return index
+    raise ValueError(f"{target!r} does not occur {occurrence_num} time(s) in the list")
+
+
+data = [5, 3, 5, 8, 5]
+print(nth_index(data, 5, 1))  
+print(nth_index(data, 5, 3))   
+
+try:
+    nth_index(data, 5, 4)
+except ValueError as e:
+    print(e)
