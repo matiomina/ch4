@@ -1,0 +1,9 @@
+def sum_and_average(*args):
+    total = 0
+    for n in args:
+        total += n
+    average = total / len(args) if args else 0
+    return (total, average)
+
+
+print(sum_and_average(1, 2, 3, 4))   # (10, 2.5)
