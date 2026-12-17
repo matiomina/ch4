@@ -1,0 +1,8 @@
+def boost_values(number, d):
+    for key in d:
+        d[key] += number
+
+
+scores = {"a": 1, "b": 2, "c": 3}
+boost_values(10, scores)
+print(scores)   
