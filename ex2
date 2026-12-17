@@ -1,0 +1,8 @@
+def longest_length(strings):
+    return max(len(s) for s in strings)
+
+
+words = ["apple", "fig", "banana", "kiwi"]
+width = longest_length(words)
+for w in words:
+    print(w.rjust(width))
