@@ -1,0 +1,9 @@
+def positives(numbers):
+    result = []
+    for n in numbers:
+        if n > 0:
+            result.append(n)
+    return result
+
+
+print(positives([3, -1, 0, 7, -5]))   # [3, 7]
