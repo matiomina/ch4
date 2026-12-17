@@ -1,0 +1,8 @@
+def my_sum(*args):
+    total = 0
+    for n in args:
+        total += n
+    return total
+
+
+print(my_sum(1, 2, 3, 4))   # 10
