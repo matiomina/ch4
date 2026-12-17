@@ -6,4 +6,4 @@ def positives(numbers):
     return result
 
 
-print(positives([3, -1, 0, 7, -5]))   # [3, 7]
+print(positives([3, -1, 0, 7, -5]))   
