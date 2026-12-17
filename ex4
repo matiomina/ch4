@@ -6,4 +6,4 @@ def sum_and_average(*args):
     return (total, average)
 
 
-print(sum_and_average(1, 2, 3, 4))   # (10, 2.5)
+print(sum_and_average(1, 2, 3, 4))   
