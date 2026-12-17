@@ -1,0 +1,14 @@
+def get_positive_int():
+    value = input("Enter a positive integer: ")
+    try:
+        number = int(value)
+    except ValueError:
+        return 0
+    return number if number > 0 else 0
+
+
+n = get_positive_int()
+if n == 0:
+    print("Error: that was not a positive integer.")
+else:
+    print("You entered:", n)
