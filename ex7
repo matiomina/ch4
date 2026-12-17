@@ -6,4 +6,4 @@ def positive(*args, num=0):
     return count
 
 
-print(positive(5, -10, 10, -20, 30, num=0))   # 3
+print(positive(5, -10, 10, -20, 30, num=0))   
